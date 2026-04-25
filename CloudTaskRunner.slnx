@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
   <Project Path="CloudTaskRunner.ApiService/CloudTaskRunner.ApiService.csproj" />
   <Project Path="CloudTaskRunner.AppHost/CloudTaskRunner.AppHost.csproj" />
   <Project Path="CloudTaskRunner.ServiceDefaults/CloudTaskRunner.ServiceDefaults.csproj" />
