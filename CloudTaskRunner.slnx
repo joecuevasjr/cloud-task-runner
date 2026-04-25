@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CloudTaskRunner.ApiService/CloudTaskRunner.ApiService.csproj" />
+  <Project Path="CloudTaskRunner.AppHost/CloudTaskRunner.AppHost.csproj" />
+  <Project Path="CloudTaskRunner.ServiceDefaults/CloudTaskRunner.ServiceDefaults.csproj" />
+  <Project Path="CloudTaskRunner.Tests/CloudTaskRunner.Tests.csproj" />
+  <Project Path="CloudTaskRunner.Web/CloudTaskRunner.Web.csproj" />
+</Solution>
