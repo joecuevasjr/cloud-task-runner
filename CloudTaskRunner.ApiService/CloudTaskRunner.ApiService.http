@@ -1,6 +1,22 @@
 @ApiService_HostAddress = http://localhost:5489
 
-GET {{ApiService_HostAddress}}/weatherforecast/
+# @name createJob
+POST {{ApiService_HostAddress}}/jobs
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "sample-job"
+}
+
+###
+
+### List jobs
+GET {{ApiService_HostAddress}}/jobs
 Accept: application/json
 
 ###
+
+### Get a job by id
+GET {{ApiService_HostAddress}}/jobs/{{createJob.response.body.$.id}}
+Accept: application/json
